@@ -50,6 +50,8 @@ streamlit run app.py
 
 ## 📸 Project Preview
 
+![AI Code Review Assistant](screenshot 2026-12-23 192934.png)
+
 Add your dashboard screenshot here.
 
 ## 🎯 Project Objective
